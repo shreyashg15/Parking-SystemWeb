@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Bookings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2>My Bookings</h2>
+    <div id="booking-list">
+        <!-- Existing booking list here -->
+    </div>
+
+<h3>Cancel Booking</h3>
+<form method="post" action="CancelBookingServlet">
+    <input type="number" name="bookingId" placeholder="Enter Booking ID" required>
+    <input type="number" name="spotId" placeholder="Enter Spot ID" required>
+    <button type="submit">Cancel Booking</button>
+</form>
+<a href="LogoutServlet">Logout</a>
+
+</body>
+</html>
